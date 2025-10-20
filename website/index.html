@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroWeave - Where Technology and Dreams Converge</title>
+    <meta name="description" content="NeuroWeave explores the connection between human consciousness and technology through safe, non-invasive dream enhancement and AI-powered sleep research.">
+    <link href="./css/output.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-neural-gradient min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <span class="text-3xl">🌙</span>
+                    <span class="text-2xl font-bold text-gradient">NeuroWeave</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-neural-purple transition-colors">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-neural-purple transition-colors">About</a>
+                    <a href="research.html" class="text-gray-300 hover:text-neural-purple transition-colors">Research</a>
+                    <a href="technology.html" class="text-gray-300 hover:text-neural-purple transition-colors">Technology</a>
+                    <a href="demo.html" class="text-gray-300 hover:text-neural-purple transition-colors">Demo</a>
+                    <a href="ethics.html" class="text-gray-300 hover:text-neural-purple transition-colors">Ethics</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-neural-purple transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2">
+                <a href="index.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Home</a>
+                <a href="about.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">About</a>
+                <a href="research.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Research</a>
+                <a href="technology.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Technology</a>
+                <a href="ethics.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Ethics</a>
+                <a href="contact.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 relative overflow-hidden bg-mesh-gradient">
+        <!-- Particle Container -->
+        <div id="particles-hero" class="particles-container"></div>
+        
+        <div class="absolute inset-0 bg-neural-pattern opacity-30"></div>
+        <div class="container mx-auto relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="mb-8 floating-animation" data-float>
+                    <span class="text-8xl">🌙</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight" data-scroll-reveal>
+                    Where Technology and <span class="text-gradient">Dreams Converge</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-400 mb-10 leading-relaxed" data-scroll-reveal>
+                    Exploring the connection between human consciousness and technology through safe, 
+                    non-invasive dream enhancement and AI-powered sleep research.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center" data-scroll-reveal>
+                    <a href="about.html" class="btn-primary inline-block" data-magnetic>
+                        Explore the Vision
+                    </a>
+                    <a href="research.html" class="btn-secondary inline-block" data-magnetic>
+                        View Research
+                    </a>
+                </div>
+                
+                <!-- Trusted By Section -->
+                <div class="mt-16 pt-8 border-t border-slate-700/50" data-scroll-reveal>
+                    <p class="text-sm text-gray-500 mb-6 uppercase tracking-wider">Research Areas</p>
+                    <div class="flex flex-wrap justify-center items-center gap-8 opacity-60">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">🧠</span>
+                            <span class="text-gray-400">Neuroscience</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">🤖</span>
+                            <span class="text-gray-400">AI & ML</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">😴</span>
+                            <span class="text-gray-400">Sleep Research</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">🔬</span>
+                            <span class="text-gray-400">Consciousness</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Animated Background Elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-neural-purple rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-slow" data-parallax="0.3"></div>
+        <div class="absolute bottom-20 right-10 w-72 h-72 bg-neural-blue rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-slow animation-delay-2000" data-parallax="0.5"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-neural-indigo rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-pulse-slow animation-delay-4000"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-6 bg-slate-900/50 relative">
+        <div class="container mx-auto">
+            <div class="text-center mb-16" data-scroll-reveal>
+                <h2 class="section-title">How NeuroWeave Works</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Combining neuroscience, AI, and bio-signal processing to enhance your sleep experience
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card hover-lift" data-scroll-reveal data-tilt>
+                    <div class="relative z-10">
+                        <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">🧠</div>
+                        <div class="w-16 h-1 bg-gradient-to-r from-neural-purple to-transparent mb-4"></div>
+                        <h3 class="text-2xl font-bold mb-3 text-neural-purple">Detect Sleep Phases</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Identify REM sleep and critical sleep states using advanced EEG sensor technology
+                        </p>
+                        <div class="mt-6 flex items-center text-sm text-neural-purple/70">
+                            <span>Learn more →</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card hover-lift" data-scroll-reveal data-tilt>
+                    <div class="relative z-10">
+                        <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">🤖</div>
+                        <div class="w-16 h-1 bg-gradient-to-r from-neural-indigo to-transparent mb-4"></div>
+                        <h3 class="text-2xl font-bold mb-3 text-neural-indigo">AI Neural Decoding</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Interpret emotional and cognitive patterns using cutting-edge AI algorithms
+                        </p>
+                        <div class="mt-6 flex items-center text-sm text-neural-indigo/70">
+                            <span>Learn more →</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card hover-lift" data-scroll-reveal data-tilt>
+                    <div class="relative z-10">
+                        <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">🎵</div>
+                        <div class="w-16 h-1 bg-gradient-to-r from-neural-blue to-transparent mb-4"></div>
+                        <h3 class="text-2xl font-bold mb-3 text-neural-blue">Subtle Sensory Cues</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Deliver non-invasive stimulation through sound, vibration, or gentle light
+                        </p>
+                        <div class="mt-6 flex items-center text-sm text-neural-blue/70">
+                            <span>Learn more →</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card hover-lift" data-scroll-reveal data-tilt>
+                    <div class="relative z-10">
+                        <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">✨</div>
+                        <div class="w-16 h-1 bg-gradient-to-r from-purple-400 to-transparent mb-4"></div>
+                        <h3 class="text-2xl font-bold mb-3 text-purple-400">Shape Dreams</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Influence dream content to promote lucid dreaming and emotional well-being
+                        </p>
+                        <div class="mt-6 flex items-center text-sm text-purple-400/70">
+                            <span>Learn more →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section class="py-20 px-6 relative">
+        <div class="container mx-auto">
+            <div class="text-center mb-16" data-scroll-reveal>
+                <h2 class="section-title">Research Applications</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    An experimental platform for advancing sleep science and consciousness research
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <!-- Application 1 -->
+                <div class="card-glass hover-lift" data-scroll-reveal>
+                    <div class="flex items-start space-x-4">
+                        <div class="text-5xl flex-shrink-0 pulse-glow">🔬</div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-4 text-gradient">Dream Cognition Research</h3>
+                            <div class="space-y-3 text-gray-400">
+                                <div class="flex items-start gap-3">
+                                    <span class="text-neural-purple mt-1">▸</span>
+                                    <p>Study dream content and emotional states</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="text-neural-purple mt-1">▸</span>
+                                    <p>Advance understanding of consciousness during sleep</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="text-neural-purple mt-1">▸</span>
+                                    <p>Contribute to sleep and neuroscience research</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Application 2 -->
+                <div class="card-glass hover-lift" data-scroll-reveal>
+                    <div class="flex items-start space-x-4">
+                        <div class="text-5xl flex-shrink-0 pulse-glow">🌿</div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-4 text-gradient-purple">Mental Wellness & Relaxation</h3>
+                            <div class="space-y-3 text-gray-400">
+                                <div class="flex items-start gap-3">
+                                    <span class="text-green-400 mt-1">▸</span>
+                                    <p>Support emotional well-being through enhanced sleep</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="text-green-400 mt-1">▸</span>
+                                    <p>Therapeutic applications for stress and anxiety</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="text-green-400 mt-1">▸</span>
+                                    <p>Promote better sleep hygiene and recovery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Application 3 -->
+                <div class="card-glass hover-lift" data-scroll-reveal>
+                    <div class="flex items-start space-x-4">
+                        <div class="text-5xl flex-shrink-0 pulse-glow">🎨</div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-4 text-gradient-purple">Creative Dream Generation</h3>
+                            <div class="space-y-3 text-gray-400">
+                                <div class="flex items-start gap-3">
+                                    <span class="text-pink-400 mt-1">▸</span>
+                                    <p>Enable creative dream experiences and improved recall</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="text-pink-400 mt-1">▸</span>
+                                    <p>Facilitate artistic and problem-solving insights</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="text-pink-400 mt-1">▸</span>
+                                    <p>Explore the creative potential of the unconscious mind</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Application 4 -->
+                <div class="card-glass hover-lift" data-scroll-reveal>
+                    <div class="flex items-start space-x-4">
+                        <div class="text-5xl flex-shrink-0 pulse-glow">📊</div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-4 text-gradient-blue">Sleep & Consciousness Studies</h3>
+                            <div class="space-y-3 text-gray-400">
+                                <div class="flex items-start gap-3">
+                                    <span class="text-blue-400 mt-1">▸</span>
+                                    <p>Assist researchers in understanding sleep mechanisms</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="text-blue-400 mt-1">▸</span>
+                                    <p>Tools for consciousness and cognition studies</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="text-blue-400 mt-1">▸</span>
+                                    <p>Support clinical sleep research applications</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 bg-gradient-to-r from-neural-purple to-neural-blue relative overflow-hidden">
+        <div class="container mx-auto text-center relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Join the Journey</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto opacity-90">
+                NeuroWeave is in early development. Stay updated on our progress as we build 
+                the future of consciousness-aware technology.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-white text-neural-purple px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-all duration-300 inline-block">
+                    Get Involved
+                </a>
+                <a href="https://github.com/zeeshantanveer/NeuroWeave" target="_blank" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-neural-purple transition-all duration-300 inline-block">
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+        <div class="absolute inset-0 bg-neural-pattern opacity-10"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-12 px-6 border-t border-slate-800">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <span class="text-2xl">🌙</span>
+                        <span class="text-xl font-bold text-gradient">NeuroWeave</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Where technology and dreams converge, new possibilities for human consciousness emerge.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Explore</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="about.html" class="hover:text-neural-purple transition-colors">About</a></li>
+                        <li><a href="research.html" class="hover:text-neural-purple transition-colors">Research</a></li>
+                        <li><a href="technology.html" class="hover:text-neural-purple transition-colors">Technology</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Resources</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="ethics.html" class="hover:text-neural-purple transition-colors">Ethics</a></li>
+                        <li><a href="https://github.com/zeeshantanveer/NeuroWeave" target="_blank" class="hover:text-neural-purple transition-colors">GitHub</a></li>
+                        <li><a href="contact.html" class="hover:text-neural-purple transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Legal</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-neural-purple transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-neural-purple transition-colors">Terms of Use</a></li>
+                        <li><a href="../LICENSE" class="hover:text-neural-purple transition-colors">MIT License</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 NeuroWeave. All rights reserved. Built with 💜 for the future of consciousness.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/enhanced-animations.js"></script>
+</body>
+</html>

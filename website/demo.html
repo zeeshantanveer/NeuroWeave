@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Demo - NeuroWeave</title>
+    <meta name="description" content="Experience interactive demonstrations of NeuroWeave's sleep monitoring, brain activity visualization, and dream analysis technology.">
+    <link href="./css/output.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-neural-gradient min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <span class="text-3xl">🌙</span>
+                    <span class="text-2xl font-bold text-gradient">NeuroWeave</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-neural-purple transition-colors">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-neural-purple transition-colors">About</a>
+                    <a href="research.html" class="text-gray-300 hover:text-neural-purple transition-colors">Research</a>
+                    <a href="technology.html" class="text-gray-300 hover:text-neural-purple transition-colors">Technology</a>
+                    <a href="demo.html" class="text-neural-purple font-semibold">Demo</a>
+                    <a href="ethics.html" class="text-gray-300 hover:text-neural-purple transition-colors">Ethics</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-neural-purple transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2">
+                <a href="index.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Home</a>
+                <a href="about.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">About</a>
+                <a href="research.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Research</a>
+                <a href="technology.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Technology</a>
+                <a href="demo.html" class="block py-2 text-neural-purple font-semibold">Demo</a>
+                <a href="ethics.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Ethics</a>
+                <a href="contact.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-12 px-6">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 text-gradient">Interactive Demo</h1>
+            <p class="text-xl text-gray-400">
+                Experience NeuroWeave's technology through interactive visualizations and simulations
+            </p>
+        </div>
+    </section>
+
+    <!-- Sleep Wave Visualization -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="card">
+                <h2 class="text-3xl font-bold mb-4 text-neural-purple">Neural Signal Patterns</h2>
+                <p class="text-gray-400 mb-6">
+                    Real-time visualization of brain wave patterns during different sleep stages. 
+                    Each wave represents different frequency bands detected by EEG sensors.
+                </p>
+                <div class="bg-slate-900/50 rounded-lg p-4">
+                    <canvas id="sleep-wave-canvas" style="width: 100%; height: 200px;"></canvas>
+                </div>
+                <div class="grid md:grid-cols-4 gap-4 mt-6">
+                    <div class="text-center">
+                        <div class="w-4 h-4 bg-purple-600 rounded-full mx-auto mb-2"></div>
+                        <p class="text-sm text-gray-400">Delta (0.5-4 Hz)</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-4 h-4 bg-indigo-500 rounded-full mx-auto mb-2"></div>
+                        <p class="text-sm text-gray-400">Theta (4-8 Hz)</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-4 h-4 bg-blue-500 rounded-full mx-auto mb-2"></div>
+                        <p class="text-sm text-gray-400">Alpha (8-13 Hz)</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-4 h-4 bg-purple-400 rounded-full mx-auto mb-2"></div>
+                        <p class="text-sm text-gray-400">Beta (13-30 Hz)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brain Activity Network -->
+    <section class="py-12 px-6 bg-slate-900/50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="card">
+                <h2 class="text-3xl font-bold mb-4 text-neural-indigo">Neural Network Activity</h2>
+                <p class="text-gray-400 mb-6">
+                    Simulated neural network showing connections and activity patterns. 
+                    Nodes represent neural clusters, lines show signal pathways.
+                </p>
+                <div class="bg-slate-900/50 rounded-lg p-4">
+                    <canvas id="brain-activity-canvas" style="width: 100%; height: 400px;"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REM Sleep Stage Monitor -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="card">
+                <div id="rem-stage-indicator"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Stats -->
+    <section class="py-12 px-6 bg-slate-900/50">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gradient">Research Impact</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card text-center">
+                    <div class="text-6xl mb-4">📊</div>
+                    <div id="stat-studies" class="text-4xl font-bold text-neural-purple mb-2">0</div>
+                    <p class="text-gray-400">Sleep Studies Analyzed</p>
+                </div>
+                <div class="card text-center">
+                    <div class="text-6xl mb-4">🎯</div>
+                    <div id="stat-accuracy" class="text-4xl font-bold text-neural-indigo mb-2">0%</div>
+                    <p class="text-gray-400">REM Detection Accuracy</p>
+                </div>
+                <div class="card text-center">
+                    <div class="text-6xl mb-4">👥</div>
+                    <div id="stat-participants" class="text-4xl font-bold text-neural-blue mb-2">0</div>
+                    <p class="text-gray-400">Research Participants</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Metrics -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gradient">System Performance</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card text-center">
+                    <h3 class="text-xl font-bold mb-6 text-neural-purple">REM Detection</h3>
+                    <canvas id="progress-rem" width="150" height="150" class="mx-auto"></canvas>
+                    <p class="text-gray-400 mt-4">Success Rate</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-xl font-bold mb-6 text-neural-indigo">Signal Accuracy</h3>
+                    <canvas id="progress-accuracy" width="150" height="150" class="mx-auto"></canvas>
+                    <p class="text-gray-400 mt-4">Processing Accuracy</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-xl font-bold mb-6 text-green-400">Safety Score</h3>
+                    <canvas id="progress-safety" width="150" height="150" class="mx-auto"></canvas>
+                    <p class="text-gray-400 mt-4">Safety Compliance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dream Journal Demo -->
+    <section class="py-12 px-6 bg-slate-900/50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="card">
+                <h2 class="text-3xl font-bold mb-4 text-purple-400">Dream Analysis Dashboard</h2>
+                <p class="text-gray-400 mb-8">
+                    Sample dream journal entries showing mood classification, keyword extraction, 
+                    and emotional intensity analysis powered by AI.
+                </p>
+                <div id="dream-journal-demo"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Features Info -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <div class="card bg-gradient-to-br from-neural-purple/20 to-neural-blue/20 border-neural-purple">
+                <h2 class="text-3xl font-bold mb-6 text-center text-gradient">Try It Yourself</h2>
+                <p class="text-lg text-gray-300 text-center mb-8 leading-relaxed">
+                    These visualizations demonstrate the core technologies behind NeuroWeave. 
+                    In actual use, they would display real-time data from EEG sensors and AI analysis.
+                </p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-slate-800/50 rounded-lg p-6">
+                        <h3 class="font-bold mb-3 text-neural-purple">Real-Time Processing</h3>
+                        <p class="text-gray-400 text-sm">
+                            All visualizations update in real-time with sub-100ms latency, 
+                            crucial for accurate sleep stage detection.
+                        </p>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-lg p-6">
+                        <h3 class="font-bold mb-3 text-neural-indigo">AI-Powered Analysis</h3>
+                        <p class="text-gray-400 text-sm">
+                            Machine learning models process neural signals to identify patterns 
+                            and predict sleep stages.
+                        </p>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-lg p-6">
+                        <h3 class="font-bold mb-3 text-neural-blue">Interactive Feedback</h3>
+                        <p class="text-gray-400 text-sm">
+                            The system responds to detected sleep states with appropriate 
+                            sensory stimulation timing.
+                        </p>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-lg p-6">
+                        <h3 class="font-bold mb-3 text-purple-400">Safety Monitoring</h3>
+                        <p class="text-gray-400 text-sm">
+                            Continuous health monitoring with automatic intervention 
+                            protocols for participant safety.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 px-6 bg-gradient-to-r from-neural-purple to-neural-blue">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">Want to Learn More?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto opacity-90">
+                Explore the technology behind these demonstrations or get involved in our research.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="technology.html" class="bg-white text-neural-purple px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-all duration-300 inline-block">
+                    View Technology
+                </a>
+                <a href="contact.html" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-neural-purple transition-all duration-300 inline-block">
+                    Get Involved
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-12 px-6 border-t border-slate-800">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <span class="text-2xl">🌙</span>
+                        <span class="text-xl font-bold text-gradient">NeuroWeave</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Where technology and dreams converge, new possibilities for human consciousness emerge.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Explore</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="about.html" class="hover:text-neural-purple transition-colors">About</a></li>
+                        <li><a href="research.html" class="hover:text-neural-purple transition-colors">Research</a></li>
+                        <li><a href="technology.html" class="hover:text-neural-purple transition-colors">Technology</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Resources</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="demo.html" class="hover:text-neural-purple transition-colors">Demo</a></li>
+                        <li><a href="ethics.html" class="hover:text-neural-purple transition-colors">Ethics</a></li>
+                        <li><a href="https://github.com/zeeshantanveer/NeuroWeave" target="_blank" class="hover:text-neural-purple transition-colors">GitHub</a></li>
+                        <li><a href="contact.html" class="hover:text-neural-purple transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Legal</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-neural-purple transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-neural-purple transition-colors">Terms of Use</a></li>
+                        <li><a href="../LICENSE" class="hover:text-neural-purple transition-colors">MIT License</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 NeuroWeave. All rights reserved. Built with 💜 for the future of consciousness.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/visualizations.js"></script>visualizations.js"></script>    <script src="./js/enhanced-animations.js"></script>
+</body>
+</html>

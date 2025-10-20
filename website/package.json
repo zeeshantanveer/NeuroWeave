@@ -1,0 +1,24 @@
+{
+  "name": "neuroweave-website",
+  "version": "1.0.0",
+  "description": "NeuroWeave - Bridging consciousness and technology through dream enhancement",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./css/input.css -o ./css/output.css --watch",
+    "build": "npx tailwindcss -i ./css/input.css -o ./css/output.css --minify"
+  },
+  "keywords": [
+    "neuroscience",
+    "AI",
+    "dreams",
+    "consciousness",
+    "sleep-research"
+  ],
+  "author": "Zeeshan Tanveer",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32"
+  }
+}

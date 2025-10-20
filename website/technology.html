@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology - NeuroWeave</title>
+    <meta name="description" content="Discover the cutting-edge technologies powering NeuroWeave: EEG sensors, AI neural decoding, and real-time feedback systems.">
+    <link href="./css/output.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-neural-gradient min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <span class="text-3xl">🌙</span>
+                    <span class="text-2xl font-bold text-gradient">NeuroWeave</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-neural-purple transition-colors">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-neural-purple transition-colors">About</a>
+                    <a href="research.html" class="text-gray-300 hover:text-neural-purple transition-colors">Research</a>
+                    <a href="technology.html" class="text-neural-purple font-semibold">Technology</a>
+                    <a href="ethics.html" class="text-gray-300 hover:text-neural-purple transition-colors">Ethics</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-neural-purple transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2">
+                <a href="index.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Home</a>
+                <a href="about.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">About</a>
+                <a href="research.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Research</a>
+                <a href="technology.html" class="block py-2 text-neural-purple font-semibold">Technology</a>
+                <a href="ethics.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Ethics</a>
+                <a href="contact.html" class="block py-2 text-gray-300 hover:text-neural-purple transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-12 px-6">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 text-gradient">Technology Stack</h1>
+            <p class="text-xl text-gray-400">
+                Cutting-edge neuroscience tools and AI systems powering dream enhancement research
+            </p>
+        </div>
+    </section>
+
+    <!-- Tech Overview -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-8 mb-16">
+                <!-- EEG Sensors -->
+                <div class="card">
+                    <div class="text-6xl mb-4">🧠</div>
+                    <h2 class="text-3xl font-bold mb-4 text-neural-purple">EEG Sensors</h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Medical-grade electroencephalography (EEG) systems for real-time brain activity monitoring 
+                        during sleep. Non-invasive sensors detect electrical signals from neural activity.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-purple">•</span>
+                            <span class="text-gray-400">Multi-channel EEG headsets (8-32 channels)</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-purple">•</span>
+                            <span class="text-gray-400">High sampling rates (256-512 Hz)</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-purple">•</span>
+                            <span class="text-gray-400">Wireless and comfortable for sleep use</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-purple">•</span>
+                            <span class="text-gray-400">Real-time data streaming and processing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Neural Decoding -->
+                <div class="card">
+                    <div class="text-6xl mb-4">🤖</div>
+                    <h2 class="text-3xl font-bold mb-4 text-neural-indigo">AI Neural Decoding</h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Advanced machine learning models that interpret brain signals to recognize sleep phases, 
+                        emotional states, and cognitive patterns during dreams.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-indigo">•</span>
+                            <span class="text-gray-400">Deep learning neural networks (CNN, RNN)</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-indigo">•</span>
+                            <span class="text-gray-400">Real-time sleep stage classification</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-indigo">•</span>
+                            <span class="text-gray-400">Emotional pattern recognition</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-indigo">•</span>
+                            <span class="text-gray-400">Predictive modeling for dream states</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Signal Processing -->
+                <div class="card">
+                    <div class="text-6xl mb-4">📊</div>
+                    <h2 class="text-3xl font-bold mb-4 text-neural-blue">Signal Processing</h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Sophisticated algorithms for filtering, analyzing, and extracting meaningful patterns 
+                        from raw neural signals with minimal latency.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-blue">•</span>
+                            <span class="text-gray-400">Digital filtering (bandpass, notch filters)</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-blue">•</span>
+                            <span class="text-gray-400">Fourier analysis for frequency detection</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-blue">•</span>
+                            <span class="text-gray-400">Artifact removal and noise reduction</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-neural-blue">•</span>
+                            <span class="text-gray-400">Feature extraction for ML models</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feedback Systems -->
+                <div class="card">
+                    <div class="text-6xl mb-4">🎵</div>
+                    <h2 class="text-3xl font-bold mb-4 text-purple-400">Sensory Feedback</h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Non-invasive stimulation devices that deliver subtle cues to influence dream content 
+                        without disrupting sleep continuity.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3">
+                            <span class="text-purple-400">•</span>
+                            <span class="text-gray-400">Binaural audio stimulation systems</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-purple-400">•</span>
+                            <span class="text-gray-400">Gentle LED light modulation</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-purple-400">•</span>
+                            <span class="text-gray-400">Haptic vibration devices</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-purple-400">•</span>
+                            <span class="text-gray-400">Adaptive intensity based on sleep depth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Architecture -->
+    <section class="py-12 px-6 bg-slate-900/50">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gradient">System Architecture</h2>
+            <div class="card max-w-4xl mx-auto">
+                <div class="space-y-8">
+                    <!-- Layer 1 -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-neural-purple flex items-center">
+                            <span class="mr-3">1.</span> Data Acquisition Layer
+                        </h3>
+                        <div class="ml-8 bg-slate-800/50 rounded-lg p-6">
+                            <p class="text-gray-400 mb-4">
+                                EEG headsets capture neural signals at 256+ Hz sampling rate. Data is 
+                                wirelessly transmitted to the processing unit with &lt;50ms latency.
+                            </p>
+                            <div class="text-sm text-gray-500 font-mono bg-slate-900/50 rounded p-3">
+                                EEG Sensors → Wireless Transmitter → Data Buffer → Preprocessing
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Layer 2 -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-neural-indigo flex items-center">
+                            <span class="mr-3">2.</span> Signal Processing Layer
+                        </h3>
+                        <div class="ml-8 bg-slate-800/50 rounded-lg p-6">
+                            <p class="text-gray-400 mb-4">
+                                Real-time filtering removes artifacts and noise. Frequency domain analysis 
+                                extracts relevant features for sleep stage detection.
+                            </p>
+                            <div class="text-sm text-gray-500 font-mono bg-slate-900/50 rounded p-3">
+                                Raw Signal → Filtering → FFT Analysis → Feature Extraction
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Layer 3 -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-neural-blue flex items-center">
+                            <span class="mr-3">3.</span> AI Inference Layer
+                        </h3>
+                        <div class="ml-8 bg-slate-800/50 rounded-lg p-6">
+                            <p class="text-gray-400 mb-4">
+                                Deep learning models classify sleep stages (Wake, N1, N2, N3, REM) and 
+                                detect emotional patterns in real-time.
+                            </p>
+                            <div class="text-sm text-gray-500 font-mono bg-slate-900/50 rounded p-3">
+                                Features → Neural Network → Sleep Stage + Emotional State
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Layer 4 -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-purple-400 flex items-center">
+                            <span class="mr-3">4.</span> Feedback Control Layer
+                        </h3>
+                        <div class="ml-8 bg-slate-800/50 rounded-lg p-6">
+                            <p class="text-gray-400 mb-4">
+                                Based on detected states, system triggers appropriate sensory cues at 
+                                optimal timing to influence dream content safely.
+                            </p>
+                            <div class="text-sm text-gray-500 font-mono bg-slate-900/50 rounded p-3">
+                                Decision Engine → Stimulus Selection → Device Control → Feedback
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Software Stack -->
+    <section class="py-12 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gradient">Software Technologies</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-4 text-neural-purple">Machine Learning</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• PyTorch / TensorFlow for neural networks</li>
+                        <li>• Scikit-learn for classical ML</li>
+                        <li>• ONNX for model deployment</li>
+                        <li>• Custom architectures for EEG analysis</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-4 text-neural-indigo">Signal Processing</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• Python with NumPy/SciPy</li>
+                        <li>• MNE-Python for EEG analysis</li>
+                        <li>• Real-time DSP algorithms</li>
+                        <li>• Custom filter implementations</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-4 text-neural-blue">Data Management</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• Time-series databases</li>
+                        <li>• Encrypted data storage</li>
+                        <li>• HIPAA-compliant systems</li>
+                        <li>• Research data repositories</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-4 text-purple-400">Development Tools</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• Jupyter notebooks for research</li>
+                        <li>• Git version control</li>
+                        <li>• CI/CD pipelines</li>
+                        <li>• Comprehensive test suites</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Features -->
+    <section class="py-12 px-6 bg-slate-900/50">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gradient">Safety & Monitoring</h2>
+            <div class="space-y-4">
+                <div class="card">
+                    <div class="flex items-start space-x-4">
+                        <span class="text-3xl">🛡️</span>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2 text-green-400">Real-time Health Monitoring</h3>
+                            <p class="text-gray-400">
+                                Continuous monitoring of vital signs and sleep quality with automatic intervention 
+                                if abnormalities are detected.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="flex items-start space-x-4">
+                        <span class="text-3xl">⚠️</span>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2 text-yellow-400">Emergency Protocols</h3>
+                            <p class="text-gray-400">
+                                Automatic shutdown and alert systems if sleep disruption or health concerns arise 
+                                during operation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="flex items-start space-x-4">
+                        <span class="text-3xl">🔒</span>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2 text-blue-400">Data Security</h3>
+                            <p class="text-gray-400">
+                                End-to-end encryption for all neural data with strict access controls and 
+                                privacy protections.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 px-6 bg-gradient-to-r from-neural-purple to-neural-blue">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">Explore Our Open Source Code</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto opacity-90">
+                NeuroWeave is built on open science principles. View our code, contribute, or learn more.
+            </p>
+            <a href="https://github.com/zeeshantanveer/NeuroWeave" target="_blank" class="bg-white text-neural-purple px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-all duration-300 inline-block">
+                View on GitHub
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-12 px-6 border-t border-slate-800">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <span class="text-2xl">🌙</span>
+                        <span class="text-xl font-bold text-gradient">NeuroWeave</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Where technology and dreams converge, new possibilities for human consciousness emerge.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Explore</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="about.html" class="hover:text-neural-purple transition-colors">About</a></li>
+                        <li><a href="research.html" class="hover:text-neural-purple transition-colors">Research</a></li>
+                        <li><a href="technology.html" class="hover:text-neural-purple transition-colors">Technology</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Resources</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="ethics.html" class="hover:text-neural-purple transition-colors">Ethics</a></li>
+                        <li><a href="https://github.com/zeeshantanveer/NeuroWeave" target="_blank" class="hover:text-neural-purple transition-colors">GitHub</a></li>
+                        <li><a href="contact.html" class="hover:text-neural-purple transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-neural-purple">Legal</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-neural-purple transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-neural-purple transition-colors">Terms of Use</a></li>
+                        <li><a href="../LICENSE" class="hover:text-neural-purple transition-colors">MIT License</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 NeuroWeave. All rights reserved. Built with 💜 for the future of consciousness.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/enhanced-animations.js"></script></body>
+</html>
